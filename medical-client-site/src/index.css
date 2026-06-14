@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f1f5f9;
+  direction: rtl;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden; /* جلو گیری از اسکرول کل صفحه */
+}
+
+.form-container {
+  background-color: #ffffff;
+  max-width: 680px;
+  width: 95%;
+  max-height: 95vh; /* محدود کردن ارتفاع فرم برای مانیتورهای کوچک */
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-header {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 16px;
+  text-align: center;
+}
+
+.form-header h2 { font-size: 1.3rem; margin-bottom: 4px; }
+.form-header p { font-size: 0.8rem; color: #94a3b8; }
+
+form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto; /* اگر مانیتور خیلی ریز بود فقط خود فرم داخلش اسکرول نرم بخورد */
+}
+
+.form-grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-grid-three {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+label { font-size: 0.8rem; font-weight: 600; color: #475569; }
+.required { color: #ef4444; }
+
+input[type="text"], textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  background-color: #f8fafc;
+  outline: none;
+}
+
+input[type="text"]:focus, textarea:focus {
+  border-color: #3b82f6;
+  background-color: #ffffff;
+}
+
+.file-upload-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #f8fafc;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px dashed #cbd5e1;
+}
+
+.btn-file-label {
+  background-color: #e2e8f0;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.file-name-text {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.alert-box {
+  padding: 10px;
+  border-radius: 6px;
+  margin: 10px 20px 0 20px;
+  font-size: 0.85rem;
+  text-align: center;
+}
+.alert-box.success { background-color: #e0f2fe; color: #0369a1; }
+
+.btn-submit {
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
